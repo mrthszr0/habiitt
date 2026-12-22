@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "lang": "tr",
+    "name": "Türkçe"
+  },
+  "tabs": {
+    "today": "Bugün",
+    "vocab": "Kelime",
+    "agenda": "Ajanda",
+    "analysis": "Analiz"
+  },
+  "stamps": {
+    "flower": "Çiçek",
+    "star": "Yıldız",
+    "heart": "Kalp",
+    "leaf": "Yaprak",
+    "check": "Tik"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "owner_name": "İsim",
+    "theme": "Tema",
+    "dot_grid": "Nokta Izgarası",
+    "garden": "Mini Saksı Bitkisi",
+    "daily_word": "Günün Kelimesi"
+  }
+}

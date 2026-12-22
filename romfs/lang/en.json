@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "lang": "en",
+    "name": "English"
+  },
+  "tabs": {
+    "today": "Today",
+    "vocab": "Vocab",
+    "agenda": "Agenda",
+    "analysis": "Analysis"
+  },
+  "stamps": {
+    "flower": "Flower",
+    "star": "Star",
+    "heart": "Heart",
+    "leaf": "Leaf",
+    "check": "Check"
+  },
+  "settings": {
+    "title": "Settings",
+    "owner_name": "Name",
+    "theme": "Theme",
+    "dot_grid": "Dot Grid",
+    "garden": "Mini Potted Plant",
+    "daily_word": "Word of the Day"
+  }
+}
